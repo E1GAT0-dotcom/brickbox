@@ -1,0 +1,160 @@
+Brickbox - play places and build your own.
+
+playing
+WASD or up/down arrows to walk, space to jump
+left/right arrows or drag the mouse to turn the camera, I / O to zoom
+2D places: A/D or left/right to walk, W, up or space to jump
+
+gears
+1-9 and 0 (or click a slot at the bottom) to hold a gear, again to put it away
+click to use it: sword (click twice fast to lunge), rocket launcher,
+time bomb (run!), pizza (heals you), paintball gun, superball (bounces),
+slingshot, trowel (builds a wall), hyperlaser
+gravity coil: jump way higher, speed coil: run fast (just hold them)
+while you hold a gear the mouse aims it, so turn the camera with the arrows
+
+games page
+Show: All / 3D / 2D / Favourites picks which places you see. Sort: Most Playing or A-Z for the places people are playing now
+click the star in a card's corner to make it a favourite. cards show how many people are playing,
+how many times you've visited, and who made the place
+favourites and visits go in your Badges save code, so copy it before you leave
+
+TNT: touch it, shoot it or blow something up next to it and it flashes, then explodes (and sets off any TNT nearby)
+trusses: walk into one to climb it. conveyors carry you, spinners kill you, you can stand on balls
+
+seats, cars, motorbikes, trains, planes and boats
+walk into a seat to sit down, space to get up
+walk into a car to drive it: W/S to go and reverse, A/D to steer (2D: A/D), space to hop out.
+cars are real physics: they bounce on their springs, jump off ramps, flip over and get thrown by TNT
+plane: W/S throttle up and down, A/D turn, up/down arrows climb and dive. it needs speed to lift off,
+and a hard crash blows it up
+boat: drive it on water like a car. it floats and bobs on the waves
+motorbike: walk into it, W/S to go, A/D to steer. it leans into turns
+train: walk into it to ride in the cab. W/S drive it along its track.
+an Auto train runs round its track by itself (W/S still speed it up or slow it down)
+water: you swim in it. hold space to swim up (and jump out at the top)
+wreck cars, planes and boats lose their panels when they crash
+ice is slippery: you and cars slide on it
+
+hats and faces
+Character page: the arrows under Hat & Face pick a hat and a face. people online see them too
+
+blockbucks and badges
+you earn 1 Blockbuck for every minute you play (2 in the official games). your total is at the top right
+some places give you a badge when you do something. they show on the Badges page
+Scratch forgets both when the project restarts, so press Copy Save Code on the Badges page,
+keep the code somewhere (click it, then Ctrl+A and Ctrl+C), and use Load Save Code to get them back later
+
+chat
+press / to say something (Enter sends it, Escape cancels). it pops up over your head and in the list at the top left
+bad words show up as #### for everyone
+
+playing online
+everyone playing a place shows up under Playing Now on the Games page,
+click one to join them. up to 8 people at once, names show over their heads
+the board at the top right shows KOs (knockouts), WOs (wipeouts) and Blockbucks
+if a place has team spawns you get put on a team: your name goes the team's colour
+and your teammates' gears can't hurt you
+if the server is full or the connection drops you get a Disconnected box: Reconnect tries again
+
+building (Brickbox Studio, its own project: brickbox-studio.sb3)
+WASD to fly, Q/E down/up, arrows to look around (2D: WASD/arrows to pan)
+pick a tool on the toolbar: Select, Move, Scale, Rotate, Paint
+click a part to pick it, drag it with Move or Scale
+R / F up / down, X delete, Z undo, Y redo
+drag on empty space to look around (2D: slides the view), Shift+drag to pick lots of parts (Shift only works on TurboWarp)
+click a value in Properties to change it
+click Workspace in the Explorer for place settings (name, 2D/3D, sky, gravity...)
+StarterPack: click the letters to pick the place's gears
+  Gears: S sword, R rocket, B bomb, P pizza, G paintball
+  More: O superball, N slingshot, T trowel, C gravity coil, D speed coil, L hyperlaser
+Insert has Truss, Ball, Cylinder, Wedge, Conveyor and Spinner too
+Insert > TeamSpawn: its colour is the team (paint them red and blue for red vs blue)
+Insert > Seat and Insert > Car (a car you can drive)
+Insert's right-hand column: Plane, Boat, Motorbike, Water, Train, Track, and Wreck Car, Wreck Plane,
+Wreck Boat (panels welded on that break off in crashes)
+trains: put Track parts end to end (or meeting at corners) and a Train on top. the train follows them.
+a train's Auto box in Properties (where Anchored is on other parts): ticked = runs by itself
+Material in Properties: click it to go through Plastic, Wood, Slate, Concrete, Metal, Grass, Brick, Sand,
+Ice (slippery) and Neon (glows). only Plastic has studs. on a model it changes every part
+Insert > Sign: its Name is written on its front. click Name in Properties to change the words, Rotate to turn it
+Insert > NPC: a character with a name tag (its Name). it turns to face players who come close
+View menu: bring back Explorer or Properties after closing them with their X; the - boxes fold groups
+Toolbox (on the toolbar): ready-made models in lists: buildings, nature, obby bits, props,
+physics toys (brick tower, dominoes, bowling, swing door, seesaw, wrecking ball, windmill, fan)
+and vehicles (car, wreck car, wreck plane, wreck boat).
+click a name to drop it in. 2D places get their own side-view versions
+the Show box at the bottom of the Toolbox picks one list (All Models, Buildings, Nature, Obby, Props, Physics, Vehicles)
+Lighting (in the Explorer, under your parts): Sky, and Filter: Greyscale, Sepia, Dark, Warm, Cool or Faded.
+the filter is saved in your codes, so players see your place the same way
+Sky can also be Cycle: day, sunset and night take turns
+Time picks the time of day (6 am, 9 am, ... 3 am) and Speed how fast the clock runs (Normal is a day
+every 4 minutes, Slow, Fast or Stopped). picking either one turns Cycle on. both are saved in your codes
+Lighting also has Weather (None, Rain, Snow) and Fog (None, Light, Medium, Thick). both are saved in your codes
+Insert > TNT, and the Toolbox has a TNT Wall. a script can set off TNT by name with "explode"
+Scale tool: drag the blue dots on a part's sides to make it bigger or smaller
+Step box on the toolbar: how far parts move, resize and go up/down (1, 2 or 4 studs)
+Shift+drag a box over empty space to pick lots of parts, then G to group them or X to delete them
+C copies the selected part or model
+Edit > Copy and Edit > Paste: copy a part, a model or your picked parts, open another place, paste it there (3D into 3D, 2D into 2D)
+Edit > Align...: pick 2 or more parts, then line them up (left, centre, right, top or bottom)
+dragged parts sit on top of whatever is under them. hold Shift while dragging to keep the height
+2D: the Rotate tool flips a whole model left to right
+Rotate turns wedges and conveyors round (click a conveyor again to make it run backwards). vehicles can't be turned
+
+models
+Shift+click parts (in the view or the Explorer), then G or Edit > Group to make a model
+click a model to pick all of it: move, raise, turn, duplicate or delete it in one go
+pick a part inside a model in the Explorer to change just that part
+U or Edit > Ungroup breaks it back into parts. Toolbox models drop in as one model
+pick a model and click Name in Properties to rename it
+
+scripts
+pick a part, then Insert > Script (or the paper button on the toolbar)
+click the words in the Script window to change them:
+  "when touched", "when clicked", "every 1/2/5/10/30 sec" or "when game starts", then what happens
+  clicked: players click the part from up to 32 studs away (a hand shows when they can)
+  touched: kill player, teleport to a part, walk speed, jump power,
+           win the game, give badge (click the name to change it), show message, open door (a part vanishes for a few seconds)
+  game starts: slide along x / y / z (moving platforms), spin, or play a sound on repeat
+  play sound: click the name to pick another one (touched = plays once)
+click a value to type it in, x deletes a rule, up to 6 rules a script
+
+values
+game starts: leaderstat makes a number everyone sees on the leaderboard (up to 3, like Pay)
+game starts: make value makes a hidden number for each player (up to 3, like Pizzas)
+touched: set value / add to value change them (add -1 to take away)
+give gear: puts a gear in the player's backpack (click the gear name to pick another)
+give item / take item: a named thing the player carries, like Pizza Box (up to 3 at once)
+  it shows by name in the backpack, press its number to hold it. dying empties the backpack
+wait: the rules after it run that many seconds later (like Baking... wait 5, give item)
+say: a chat bubble over the part (NPCs talk this way)
+spawn copy: a copy of a named part or model appears on top of this part, and vanishes after the seconds you set
+game starts: walk to: an NPC walks back and forth to a named part (stops when a player is close)
+join team: puts the player on a team (click the colour to pick one of your TeamSpawn colours)
+  and sends them to that team's spawn. use it for a job board: one pad per job
+the blue "if" box on a touched rule: only do it if a value is right, like Pizzas >= 1
+  (you can use = > < >= <=, leave it empty to always do it)
+  or "holding Pizza Box" / "not holding Pizza Box"
+  leaderstats and values save by themselves: play again and they come back
+  (they go in your Badges save code too, so copy it before you leave)
+
+loose parts
+untick Anchored in Properties and the part falls, tumbles and can be pushed or blown up
+parts resting on something stay still until something knocks them
+online everyone sees the same loose parts (up to 60 per place)
+loose Balls are round: they roll down ramps and can knock things over
+
+joints (Edit menu, then click a face of a part)
+Weld Surface: the part sticks to what that face touches
+Hinge Surface: the part swings around a yellow pin where the faces touch
+  (for a door, put the hinge on the door's top and bottom where a small block touches its edge)
+Motor Surface: like a hinge, but it spins by itself (windmills, fans)
+Rope: a rope goes straight out of that face to the first part it meets
+Smooth Surface: takes the joint off again
+joints only move parts that are not Anchored
+
+save codes
+File > Save > Copy Play Code: share this one so people can play your place
+File > Save > Copy Edit Code: only for someone building with you
+click the code in the list, then Ctrl+A and Ctrl+C to copy it
