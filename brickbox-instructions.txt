@@ -133,6 +133,14 @@ spawn copy: a copy of a named part or model appears on top of this part, and van
 game starts: walk to: an NPC walks back and forth to a named part (stops when a player is close)
 join team: puts the player on a team (click the colour to pick one of your TeamSpawn colours)
   and sends them to that team's spawn. use it for a job board: one pad per job
+shared lists (everyone in the server sees the same ones, like an order board):
+  add to list: puts one of the words you type on a list, picked at random (like Orders: A1 A2 A3)
+  move to list: moves the first thing on one list to the end of another (Orders to Oven)
+  take from list: gives the first thing as an item, with a word in front (Pizza + A1 = "Pizza A1")
+  if the list is empty, a message shows and the rules after it don't run
+  name a sign [Orders] and it shows what's on the Orders list
+  checks can count a list: "if Orders > 0"
+pay everyone: adds to a leaderstat for every player in the server (like Pay + 10)
 the blue "if" box on a touched rule: only do it if a value is right, like Pizzas >= 1
   (you can use = > < >= <=, leave it empty to always do it)
   or "holding Pizza Box" / "not holding Pizza Box"
